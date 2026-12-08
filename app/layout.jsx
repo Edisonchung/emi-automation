@@ -2,8 +2,8 @@ import './globals.css'
 
 export const metadata = {
   title: 'EMI Automation Sdn. Bhd.',
-  description: 'EMI Automation Sdn. Bhd. (Registration No. 201901036890 (1346220-A)): industrial automation, IT infrastructure and Materialise software licences (appointed reseller), Kuala Lumpur, Malaysia.',
-  keywords: 'automation, PLC, VFD, industrial, Malaysia, IT infrastructure',
+  description: 'EMI Automation Sdn. Bhd. (Registration No. 201901036890 (1346220-A)): industrial automation, IT infrastructure and software licences (appointed Materialise reseller, authorised PDF-XChange reseller), Kuala Lumpur, Malaysia.',
+  keywords: 'automation, PLC, VFD, industrial, Malaysia, IT infrastructure, Materialise, PDF-XChange',
 }
 
 export const viewport = {

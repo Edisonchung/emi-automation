@@ -38,6 +38,7 @@ const brands = [
   { name: 'LS Electric', logo: null },
   { name: 'Vertiv', logo: null },
   { name: 'Materialise', logo: null },
+  { name: 'PDF-XChange', logo: null },
 ]
 
 export default function Brands() {
