@@ -60,6 +60,12 @@ one facts file and small variants do not.
 - No "Medical" edition, clinical or patient-use wording for Mimics until Materialise
   answers the MDA question; no Materialise logo unless the reseller agreement's brand
   rules allow it.
+- "Authorised reseller of PDF-XChange software": reseller account approved by
+  PDF-XChange Co Ltd on 8 Dec 2026 (approval email and countersigned GDPR/DPA are in
+  Assets › EMI PDF-XChange Reseller). PDF-XChange issues no reseller certificate.
+  Never publish PDF-XChange prices: publicly advertised prices must stay within ±5%
+  of PDF-XChange's MSRP or the reseller account can be removed. Their logo pack on
+  the reseller-resources page is provided for resellers' use.
 - Named customers, vendor registrations and certificates must be checkable-true.
   Capability wording can be confident; those three must be exact.
 - Never print a bank account number.

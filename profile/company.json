@@ -17,11 +17,11 @@
   },
   "revision": "2026-09",
   "whoWeAre": {
-    "p1": "EMI Automation is a Malaysian technology company working where industrial automation meets enterprise IT. We supply and integrate PLC, VFD and instrumentation systems, deliver and maintain server and network infrastructure, and are an appointed reseller of Materialise software in Malaysia.",
+    "p1": "EMI Automation is a Malaysian technology company working where industrial automation meets enterprise IT. We supply and integrate PLC, VFD and instrumentation systems, deliver and maintain server and network infrastructure, and are an appointed reseller of Materialise software and an authorised reseller of PDF-XChange software in Malaysia.",
     "p2": "Our customers are manufacturers, water utilities, data centres, retail groups, hospitals, universities and research institutes across Peninsular Malaysia. One supplier, one purchase order, one local contact — from a control panel or a server fleet to a software licence and the workstation that runs it."
   },
   "lines": [
-    { "id": "software", "head": "Materialise software licences", "img": null, "body": "Appointed reseller of Materialise software in Malaysia — Mimics®, 3-matic® and the wider Materialise portfolio — for hospitals, universities, research institutes and manufacturers." },
+    { "id": "software", "head": "Software licences", "img": null, "body": "Appointed reseller of Materialise software in Malaysia — Mimics®, 3-matic® and the wider Materialise portfolio — for hospitals, universities, research institutes and manufacturers. Authorised reseller of PDF-XChange® — Editor, Editor Plus, PDF-Tools and PRO perpetual licences, single user to site packs." },
     { "id": "it", "head": "IT infrastructure", "img": "proj-003.png", "body": "Server supply, maintenance and replacement (HP ProLiant, Dell PowerEdge, IBM), rack systems and PDUs, storage and RAID, firmware and BIOS, network verification, AV and workstation deployment." },
     { "id": "automation", "head": "Automation & instrumentation", "img": "proj-006.png", "body": "PLC and VFD control panels, HMI, telemetry and instrumentation (flow, level, pressure), E&I installation, testing and commissioning, and IT–OT integration." }
   ],
@@ -100,7 +100,7 @@
       ["Pneumatics & robotics", "Festo · SMC · FANUC · Kawasaki"],
       ["Power & IT", "Eaton · APC · Vertiv · IBM · Dell · HP"],
       ["Pumps & bearings", "Grundfos · SKF · NSK"],
-      ["Engineering software", "Materialise (appointed reseller)"],
+      ["Software", "Materialise (appointed reseller) · PDF-XChange (authorised reseller)"],
       ["Displays & AV", "HiggsMotion LED film displays · Epson projectors"]
     ],
     "footnote": "Brand names are the property of their owners; listing indicates products we supply and integrate and does not imply a distribution appointment unless stated."
