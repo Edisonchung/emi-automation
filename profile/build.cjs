@@ -204,7 +204,7 @@ const SLIDES = {
     const hdr = (t) => ({ text: t, options: { bold: true, color: C.red, fontFace: HEAD, fontSize: 10, fill: { color: C.mid } } })
     const cell = (t) => ({ text: t, options: { color: C.text, fontFace: BODY, fontSize: 10, fill: { color: C.dark } } })
     const table = [[hdr('YEAR'), hdr('CLIENT'), hdr('LOCATION'), hdr('SCOPE')], ...rows.map((r) => [cell(r.year), cell(r.client), cell(r.location), cell(r.scope)])]
-    s.addTable(table, { x: M, y: 2.0, w: W - 2 * M, colW: [0.75, 3.7, 1.75, 5.83], border: { type: 'solid', color: C.line, pt: 0.5 }, rowH: 0.38, margin: 0.05, valign: 'middle' })
+    s.addTable(table, { x: M, y: 1.9, w: W - 2 * M, colW: [0.75, 3.7, 1.75, 5.83], border: { type: 'solid', color: C.line, pt: 0.5 }, rowH: 0.32, margin: 0.05, valign: 'middle' })
     para(s, R.footnote, M, 6.55, 11, 0.3, { size: 9.5, color: C.muted })
     footer(s, n)
   },
