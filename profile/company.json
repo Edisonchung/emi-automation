@@ -81,6 +81,7 @@
     "rows": [
       { "year": "2026", "client": "Lotus’s Stores (Malaysia)", "location": "Shah Alam · Kuala Lumpur", "scope": "Four Vertiv VE 42U server racks and eight monitored rack PDUs (32 A, 7.3 kW) supplied and installed across two sites", "tags": ["it", "retail"] },
       { "year": "2026", "client": "Universiti Malaya — Faculty of Dentistry", "location": "Kuala Lumpur", "scope": "Materialise Mimics® licence: quotation, Materialise ordering with the faculty as end user, electronic licence delivery", "tags": ["software", "healthcare", "academic"] },
+      { "year": "2026", "client": "Lotus’s Stores (Malaysia)", "location": "Kuala Lumpur", "scope": "PDF-XChange® Editor Plus 3 User Pack: licence registration, ordering with Lotus’s as end user, electronic delivery", "tags": ["software", "retail"] },
       { "year": "2026", "client": "Flow Solution (Penang) Sdn. Bhd.", "location": "Penang · KL", "scope": "Multi-site AI-enabled CCTV and network surveillance platform; self-hosted cloud data-exchange platform", "tags": ["it"] },
       { "year": "2025", "client": "Lotus’s Stores (Malaysia)", "location": "Kuala Lumpur", "scope": "Supply, installation and commissioning of 8 Epson EB-2255U projectors at the head office", "tags": ["it", "retail"] },
       { "year": "2024", "client": "Enterprise client", "location": "Kuala Lumpur", "scope": "Rack-mounted server system: hardware diagnostics and maintenance, power, network, storage and cooling", "tags": ["it"] },
